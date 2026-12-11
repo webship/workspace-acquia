@@ -5,3 +5,7 @@ api_key:
 api_secret:
   label: Acquia API secret
   info: 'The secret of that token. Read by acli as ACLI_SECRET.'
+label:
+  label: Menu button name
+  info: The name of this plugin's button on each site row, instead of the provider's, in each language if you like. Empty keeps the provider's name.
+  languages: true

@@ -1,0 +1,15 @@
+{
+  "ACQUIA": "ACQUIA",
+  "Acquia Cloud": "Acquia Cloud",
+  "Deploy an artifact (acli push:artifact)…": "نشر حزمة بناء (acli push:artifact)…",
+  "Last 10 notifications": "آخر 10 إشعارات",
+  "Link and environments": "الربط والبيئات",
+  "list failed": "فشل عرض القائمة",
+  "Tail the environment logs": "متابعة سجلات البيئة",
+  "Acquia API key": "مفتاح Acquia API",
+  "The key of an API token from cloud.acquia.com (Account → API tokens). Read by acli as ACLI_KEY.": "مفتاح رمز API من cloud.acquia.com (Account → API tokens). تقرؤه acli باسم ACLI_KEY.",
+  "Acquia API secret": "سر Acquia API",
+  "The secret of that token. Read by acli as ACLI_SECRET.": "سر ذلك الرمز. تقرؤه acli باسم ACLI_SECRET.",
+  "Menu button name": "اسم زر القائمة",
+  "The name of this plugin's button on each site row, instead of the provider's, in each language if you like. Empty keeps the provider's name.": "اسم زر هذه الإضافة في كل صف موقع بدلًا من اسم المزوّد، بكل لغة إن شئت. يُبقي الحقل الفارغ اسم المزوّد."
+}
