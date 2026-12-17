@@ -1,5 +1,9 @@
 # @webship.co/workspace-acquia
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-acquia) · [GitHub](https://github.com/webship/workspace-acquia) · [Issues](https://github.com/webship/workspace-acquia/issues) · [Releases](https://github.com/webship/workspace-acquia/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/acquia) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Acquia Cloud for the [Webship Workspace](https://github.com/webship/workspace) dashboard: the **ACQUIA**
 menu on every site row, a live-site chip on the project card, "Link to Acquia Cloud" when a new folder is
 made, and the `cmd-tools-acquia.sh` command in every site workspace. A provider of
@@ -8,15 +12,17 @@ the environments modal, the get-database-and-files flow and the New-folder secti
 
 The link is `acli link` (it writes `.acquia-cli.yml` for acli and `.acquia/workspace.yml` for the dashboard); environments come from the Cloud API through acli; the pulls are `acli pull:db --no-import` into `ddev import-db` and `acli pull:files`; a deploy is `acli push:artifact`. The dashboard container reaches Acquia with an API key and secret (`ACLI_KEY`/`ACLI_SECRET`), the host with its own `acli auth:login`.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-acquia
+bash core/scripts/plugins.sh --require @webship.co/workspace-acquia
 bash core/scripts/plugins.sh --activate acquia
 bash core/scripts/plugins.sh --install acquia
 bash core/scripts/plugins.sh --configure acquia      # core/config/plugin.acquia.settings.yml
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require acquia --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page.
 
